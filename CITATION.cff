@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use cleanroom in your research or work, please cite it as below."
+title: "cleanroom — safe evaluation of untrusted repositories"
+authors:
+  - family-names: "Elugam"
+    given-names: "Aman"
+    alias: "amanvicky"
+repository-code: "https://github.com/amanvicky/cleanroom"
+url: "https://github.com/amanvicky/cleanroom"
+abstract: "Paste a GitHub repository link to get a risk report, run it in a disposable sandbox with scrubbed secrets, and wipe it on exit. Static triage plus ephemeral sandboxing for the AI-agent era."
+keywords:
+  - sandbox
+  - supply-chain-security
+  - static-analysis
+  - ai-agents
+  - open-source

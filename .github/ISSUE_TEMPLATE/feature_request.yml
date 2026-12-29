@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest an improvement to cleanroom's triage, sandbox, or reporting
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the evaluation workflow you are trying to support.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What should cleanroom do differently?
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety considerations
+      description: Does this touch sandbox isolation, secret scrubbing, fetching, or wipe-on-exit? How should the boundary be preserved?
